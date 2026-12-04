@@ -68,7 +68,7 @@ export default function App() {
       <p className="haul-hint">Drag or swipe to find you favourite memory.</p>
       <nav className="navigation" aria-label="Welcome photo navigation">
         <button className="btn-34" onClick={() => navigate(-1)}><span>Back</span></button>
-        <span className="counter" role="status" aria-live="polite" aria-atomic="true">{slide.current + 1} / {photos.length}</span>
+        {/* <span className="counter" role="status" aria-live="polite" aria-atomic="true">{slide.current + 1} / {photos.length}</span> */}
         <button className="btn-34" onClick={() => navigate(1)}><span>Next</span></button>
       </nav>
       <span className="small-note">Made with love. My patola.</span>
